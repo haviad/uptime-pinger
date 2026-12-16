@@ -1,0 +1,43 @@
+/* Colours and type follow sentry.io (fetched 2026-12-11). Light mode is the paper page with dark
+   product frames. Dark mode is the product palette on the whole page. */
+:root {
+  --hue: 160; /* surface colour, the one line that differs between the apps */
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.488rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-micro: 120ms; --dur-short: 220ms;
+  --container: 1200px; --gutter: 40px;
+  --font-display: 'Rubik', system-ui, sans-serif; --font-body: 'Rubik', system-ui, sans-serif; --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --radius-control: 8px; --radius-card: 12px; --radius-pill: 999px; --rule: 2px;
+  --shadow-frame: 8px 8px 0;
+
+  --color-lime: oklch(88.5% 0.191 124); --color-pink: oklch(68.8% 0.236 353); --color-yellow: oklch(87.3% 0.177 92);
+  --color-on-fill: oklch(14.5% 0.024 var(--hue)); --color-edge: oklch(14.5% 0.024 var(--hue));
+  --color-accent: oklch(58% 0.241 285); --color-accent-ink: oklch(98.7% 0.007 var(--hue));
+
+  --color-paper: oklch(94.9% 0.022 var(--hue)); --color-paper-2: oklch(98.7% 0.007 var(--hue)); --color-paper-3: oklch(91.4% 0.034 var(--hue));
+  --color-ink: oklch(22.8% 0.055 var(--hue)); --color-muted: oklch(44.4% 0.048 var(--hue)); --color-rule: oklch(80.6% 0.036 var(--hue));
+  --color-line: oklch(22.8% 0.055 var(--hue)); --color-frame-line: oklch(14.5% 0.024 var(--hue));
+  --color-link: oklch(49.5% 0.218 283); --color-focus: oklch(49.5% 0.218 283);
+  --color-ok: oklch(49.2% 0.13 129); --color-error: oklch(49.6% 0.194 359);
+  --color-bad-wash: oklch(92% 0.04 353);
+  color-scheme: light;
+}
+
+:root[data-theme='dark'],
+.frame {
+  --color-paper: oklch(20% 0.038 var(--hue)); --color-paper-2: oklch(22.8% 0.055 var(--hue)); --color-paper-3: oklch(28.1% 0.069 var(--hue));
+  --color-ink: oklch(96.5% 0.01 var(--hue)); --color-muted: oklch(72.7% 0.045 var(--hue)); --color-rule: oklch(37.1% 0.067 var(--hue));
+  --color-line: oklch(62% 0.06 var(--hue));
+  --color-link: oklch(88.5% 0.191 124); --color-focus: oklch(88.5% 0.191 124);
+  --color-ok: oklch(88.5% 0.191 124); --color-error: oklch(75% 0.19 353);
+  --color-bad-wash: oklch(29% 0.09 345);
+  color-scheme: dark;
+}
+
+:root[data-theme='dark'] {
+  --color-frame-line: oklch(37.1% 0.067 var(--hue));
+}
+
+@media (max-width: 40rem) {
+  :root { --gutter: 16px; --text-3xl: 1.728rem; --shadow-frame: 4px 4px 0; }
+}

@@ -1,0 +1,114 @@
+{
+ "v": 1,
+ "at": "2026-12-04T13:08:55.646Z",
+ "scope": "app",
+ "summary": {
+  "fails": 2,
+  "reflex": 0,
+  "warns": 3
+ },
+ "files": {
+  "src/AddForm.tsx": {
+   "handlers": [
+    "onChange={(e) => setUrl(e.target.value)}",
+    "onSubmit={submit}"
+   ],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "add-error",
+    "url"
+   ],
+   "scripts": []
+  },
+  "src/App.tsx": {
+   "handlers": [],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  },
+  "src/Table.tsx": {
+   "handlers": [
+    "onClick={() => onRemove(t)}",
+    "onRemove={remove}"
+   ],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  },
+  "src/ThemeToggle.tsx": {
+   "handlers": [
+    "onClick={toggle}"
+   ],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  },
+  "src/main.tsx": {
+   "handlers": [],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  }
+ },
+ "wiring": {
+  "handlers": [
+   "onChange={(e) => setUrl(e.target.value)}",
+   "onClick={() => onRemove(t)}",
+   "onClick={toggle}",
+   "onRemove={remove}",
+   "onSubmit={submit}"
+  ],
+  "links": [],
+  "fields": [],
+  "hooks": [],
+  "ids": [
+   "add-error",
+   "url"
+  ]
+ },
+ "scripts": {},
+ "pages": {
+  "http://localhost:5301/": {
+   "links": [],
+   "fields": [
+    "#url"
+   ],
+   "actions": [],
+   "forms": [
+    {
+     "key": "form 1",
+     "attrs": [
+      "method=get"
+     ],
+     "fields": [
+      "#url"
+     ],
+     "hidden": [],
+     "submits": 1,
+     "controls": [
+      "input[type=text]",
+      "button[type=submit]"
+     ]
+    }
+   ],
+   "hooked": [],
+   "headings": [
+    "uptime pinger"
+   ],
+   "figures": [],
+   "images": [],
+   "controls": 3,
+   "words": 27
+  }
+ }
+}

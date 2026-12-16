@@ -1,0 +1,5 @@
+.git
+context
+web/node_modules
+web/dist
+pinger

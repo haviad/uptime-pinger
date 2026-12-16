@@ -1,0 +1,27 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "app",
+  "shape": "app screen",
+  "theme": "custom",
+  "axes": "light/grotesk-heavy/cool",
+  "hero": "none",
+  "nav": "top bar",
+  "footer": "one line",
+  "imagery": "none",
+  "photos": [],
+  "entry": "app",
+  "fingerprint": "sentry-frames",
+  "sections": [
+   "top bar",
+   "headline",
+   "form",
+   "data"
+  ],
+  "signature": "see ui-context.md",
+  "waived": [],
+  "prompt": "Sentry-style redesign",
+  "date": "2026-12-11"
+ }
+]
